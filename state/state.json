@@ -286,6 +286,19 @@
    },
    "updated_at": 1796292536
   },
+  "RU000A10BYR0": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2028-06-17",
+    "name": "Самокат БО-03",
+    "nominal": 1000,
+    "price": 498.7,
+    "price_pct_of_nominal": 49.9,
+    "rating": null,
+    "ytm": 231.7393194788891
+   },
+   "updated_at": 1796399836
+  },
   "RU000A10BZT3": {
    "payload": {
     "is_qualified_only": null,
@@ -585,6 +598,19 @@
    },
    "updated_at": 1795047595
   },
+  "RU000A10DYZ9": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2030-11-29",
+    "name": "АСГ ТРАНСФОРМАТОРЕН БО-01",
+    "nominal": 1000,
+    "price": 542.9,
+    "price_pct_of_nominal": 54.3,
+    "rating": null,
+    "ytm": 1917.167308872365
+   },
+   "updated_at": 1796399832
+  },
   "RU000A10E4F0": {
    "payload": {
     "is_qualified_only": null,
@@ -637,6 +663,19 @@
    },
    "updated_at": 1795130276
   },
+  "RU000A10E7D8": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2029-01-20",
+    "name": "ЛКПРОГР БО-01",
+    "nominal": 1000,
+    "price": 395,
+    "price_pct_of_nominal": 39.5,
+    "rating": null,
+    "ytm": 1018.1399309877711
+   },
+   "updated_at": 1796399827
+  },
   "RU000A10EA16": {
    "payload": {
     "is_qualified_only": null,
@@ -688,6 +727,19 @@
     "ytm": 71.66860485157011
    },
    "updated_at": 1795025309
+  },
+  "RU000A10EN78": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2029-03-09",
+    "name": "БИЗНЕС АЛЬЯНС 001P-09",
+    "nominal": 1000,
+    "price": 710,
+    "price_pct_of_nominal": 71.0,
+    "rating": null,
+    "ytm": 83.59756964029106
+   },
+   "updated_at": 1796399822
   },
   "RU000A10ES32": {
    "payload": {
@@ -12736,7 +12788,24 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796292689
+   "updated_at": 1796399926
+  },
+  "profile:RU000A10BYR0": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796399978
   },
   "profile:RU000A10BZT3": {
    "payload": {
@@ -12884,7 +12953,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796198787
+   "updated_at": 1796399965
   },
   "profile:RU000A10CM89": {
    "payload": {
@@ -12930,7 +12999,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796292669
+   "updated_at": 1796399902
   },
   "profile:RU000A10CSA6": {
    "payload": {
@@ -13273,6 +13342,23 @@
    },
    "updated_at": 1795082293
   },
+  "profile:RU000A10DYZ9": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796399952
+  },
   "profile:RU000A10E4F0": {
    "payload": {
     "amort_count": 0,
@@ -13430,32 +13516,20 @@
   },
   "profile:RU000A10E7D8": {
    "payload": {
-    "amort_count": 1,
-    "amort_upcoming": 1,
-    "avg_value_5d": 681261.6000000001,
-    "bond_subtype": "До оферты (call)",
+    "amort_count": 0,
+    "bond_subtype": null,
     "calloption": null,
-    "coupon_count": 20,
-    "coupon_details": "Фиксированный с известными купонами",
-    "coupon_period_days": null,
-    "days_history": 171,
-    "days_to_redemption": "792",
-    "drawdown_from_max_pct": -24.3614931237721,
-    "has_prospectus": "0",
-    "max_52w": 101.8,
-    "min_52w": 74.9,
-    "next_amort_date": "2029-01-20",
-    "next_coupon_date": "2026-12-02",
-    "next_coupon_days": 11,
-    "next_coupon_pct": 26.5,
-    "next_coupon_value": 21.78,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
     "offerdate": null,
-    "prev_drops": 24,
-    "prev_drops_rebound_median_pct": 0.36855036855036505,
-    "prev_drops_up_share_pct": 52.17391304347826,
     "putoption": null
    },
-   "updated_at": 1795187454
+   "updated_at": 1796399939
   },
   "profile:RU000A10EA16": {
    "payload": {
@@ -13519,6 +13593,23 @@
     "putoption": null
    },
    "updated_at": 1795187462
+  },
+  "profile:RU000A10EN78": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796399912
   },
   "profile:RU000A10EQD0": {
    "payload": {
@@ -18355,6 +18446,13 @@
   "01a2371a-1db6-7f5b-9bf2-b6bc34977eb9": 1796292526,
   "01a2371a-58b7-7c01-83e9-0e81e395cf8f": 1796292526,
   "01a2371a-7df3-7418-bbef-91f0f8858c9b": 1796292526,
-  "01a23ac7-4c61-78d4-b9ac-5aec736436f4": 1796292526
+  "01a23ac7-4c61-78d4-b9ac-5aec736436f4": 1796292526,
+  "01a24172-ecca-7231-ac53-7f6ec2aeca2b": 1796399817,
+  "01a24173-438f-75fa-aec3-31904590e42b": 1796399817,
+  "01a24173-670e-7355-bfc1-4247f1aa2e86": 1796399817,
+  "01a24173-97b4-7a0e-852d-821fa9dad81c": 1796399817,
+  "01a24173-fa06-71bd-a4e9-1a4a65a0a3b3": 1796399817,
+  "01a24174-3777-7f38-92f0-d20f8ae8c989": 1796399817,
+  "01a241bf-1424-7030-818e-f4b70e6ba5d3": 1796399817
  }
 }
