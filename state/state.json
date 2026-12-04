@@ -1,5 +1,31 @@
 {
  "assets": {
+  "RU000A1008J4": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2029-03-23",
+    "name": "АФК Система БО 001P-10",
+    "nominal": 1000,
+    "price": 971.1,
+    "price_pct_of_nominal": 97.1,
+    "rating": null,
+    "ytm": 24.053193720157168
+   },
+   "updated_at": 1796425430
+  },
+  "RU000A101XN7": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2030-07-10",
+    "name": "АФК Система БО 001P-14",
+    "nominal": 1000,
+    "price": 953.4,
+    "price_pct_of_nominal": 95.3,
+    "rating": null,
+    "ytm": 23.280319527726462
+   },
+   "updated_at": 1796425433
+  },
   "RU000A103C53": {
    "payload": {
     "is_qualified_only": null,
@@ -11783,6 +11809,40 @@
    },
    "updated_at": 1795192604
   },
+  "profile:RU000A1008J4": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796425456
+  },
+  "profile:RU000A101XN7": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796425468
+  },
   "profile:RU000A1035H1": {
    "payload": {
     "amort_count": 1,
@@ -18453,6 +18513,8 @@
   "01a24173-97b4-7a0e-852d-821fa9dad81c": 1796399817,
   "01a24173-fa06-71bd-a4e9-1a4a65a0a3b3": 1796399817,
   "01a24174-3777-7f38-92f0-d20f8ae8c989": 1796399817,
-  "01a241bf-1424-7030-818e-f4b70e6ba5d3": 1796399817
+  "01a241bf-1424-7030-818e-f4b70e6ba5d3": 1796399817,
+  "01a242b7-67ba-7446-91c0-d8573787d667": 1796425427,
+  "01a242b7-99c2-7ff1-afa8-d0a5598900a9": 1796425427
  }
 }
