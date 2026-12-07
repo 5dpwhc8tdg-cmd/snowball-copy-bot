@@ -13,6 +13,19 @@
    },
    "updated_at": 1796425430
   },
+  "RU000A100K31": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2022-07-06",
+    "name": "Агрофирма Рубеж 001Р-01",
+    "nominal": 1000,
+    "price": 0,
+    "price_pct_of_nominal": null,
+    "rating": null,
+    "ytm": 0
+   },
+   "updated_at": 1796685870
+  },
   "RU000A101XN7": {
    "payload": {
     "is_qualified_only": null,
@@ -168,6 +181,19 @@
     "ytm": 22.852239517985996
    },
    "updated_at": 1796074941
+  },
+  "RU000A10B9Q9": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2028-03-24",
+    "name": "ГЛОРАКС 001Р-04",
+    "nominal": 1000,
+    "price": 948.6,
+    "price_pct_of_nominal": 94.9,
+    "rating": null,
+    "ytm": 30.891195585003235
+   },
+   "updated_at": 1796685878
   },
   "RU000A10BHX3": {
    "payload": {
@@ -383,12 +409,12 @@
     "maturity": "2028-07-14",
     "name": "Алтимейт Эдьюкейшн БО-П01",
     "nominal": 1000,
-    "price": 457.2,
-    "price_pct_of_nominal": 45.7,
+    "price": 441.7,
+    "price_pct_of_nominal": 44.2,
     "rating": null,
-    "ytm": 115.28473886930574
+    "ytm": 121.32516209254818
    },
-   "updated_at": 1796074929
+   "updated_at": 1796685859
   },
   "RU000A10C873": {
    "payload": {
@@ -435,12 +461,12 @@
     "maturity": "2028-10-31",
     "name": "Феррум БП2",
     "nominal": 1000,
-    "price": 780.3,
-    "price_pct_of_nominal": 78.0,
+    "price": 411.9,
+    "price_pct_of_nominal": 41.2,
     "rating": null,
-    "ytm": 107.5511069835701
+    "ytm": 482.7452248396282
    },
-   "updated_at": 1796074943
+   "updated_at": 1796685866
   },
   "RU000A10CST6": {
    "payload": {
@@ -500,12 +526,12 @@
     "maturity": "2028-10-05",
     "name": "ПЭТ ПЛАСТ 001Р-01",
     "nominal": 1000,
-    "price": 845.7,
-    "price_pct_of_nominal": 84.6,
+    "price": 803.8,
+    "price_pct_of_nominal": 80.4,
     "rating": null,
-    "ytm": 32.73199402074957
+    "ytm": 36.95302669326655
    },
-   "updated_at": 1795639336
+   "updated_at": 1796685874
   },
   "RU000A10DD97": {
    "payload": {
@@ -669,12 +695,12 @@
     "maturity": "2029-07-11",
     "name": "ГЛОРАКС 001Р-05",
     "nominal": 1000,
-    "price": 838.8,
-    "price_pct_of_nominal": 83.9,
+    "price": 784.1,
+    "price_pct_of_nominal": 78.4,
     "rating": null,
-    "ytm": 31.56695057646336
+    "ytm": 36.40479525360956
    },
-   "updated_at": 1795786352
+   "updated_at": 1796685863
   },
   "RU000A10E6J7": {
    "payload": {
@@ -11826,6 +11852,23 @@
    },
    "updated_at": 1796425456
   },
+  "profile:RU000A100K31": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796686038
+  },
   "profile:RU000A101XN7": {
    "payload": {
     "amort_count": 0,
@@ -12668,6 +12711,23 @@
    },
    "updated_at": 1795107056
   },
+  "profile:RU000A10B9Q9": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796686065
+  },
   "profile:RU000A10BJL4": {
    "payload": {
     "amort_count": 0,
@@ -12865,7 +12925,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796399978
+   "updated_at": 1796685992
   },
   "profile:RU000A10BZT3": {
    "payload": {
@@ -12962,7 +13022,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796075072
+   "updated_at": 1796685981
   },
   "profile:RU000A10C873": {
    "payload": {
@@ -13059,7 +13119,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796399902
+   "updated_at": 1796686013
   },
   "profile:RU000A10CSA6": {
    "payload": {
@@ -13185,7 +13245,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796292637
+   "updated_at": 1796685970
   },
   "profile:RU000A10D4S4": {
    "payload": {
@@ -13202,7 +13262,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1795639511
+   "updated_at": 1796686051
   },
   "profile:RU000A10D665": {
    "payload": {
@@ -13417,7 +13477,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796399952
+   "updated_at": 1796686024
   },
   "profile:RU000A10E4F0": {
    "payload": {
@@ -13497,7 +13557,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1795786457
+   "updated_at": 1796686003
   },
   "profile:RU000A10E6D0": {
    "payload": {
@@ -14488,8 +14548,6 @@
      "RU000A103XW4": "AAA",
      "RU000A103ZJ6": "AAA",
      "RU000A104081": "AAA",
-     "RU000A1040T6": "AAA",
-     "RU000A1040U4": "AAA",
      "RU000A1043J1": "AA",
      "RU000A1043P8": "AAA",
      "RU000A1043Q6": "AAA",
@@ -14891,7 +14949,6 @@
      "RU000A10DJH8": "AA-",
      "RU000A10DKS3": "AA",
      "RU000A10DM21": "AAA",
-     "RU000A10DMD1": "AAA",
      "RU000A10DME9": "AAA",
      "RU000A10DMF6": "AAA",
      "RU000A10DMP5": "AA+",
@@ -15046,7 +15103,6 @@
      "RU000A10F9B7": "AAA",
      "RU000A10F9F8": "AAA",
      "RU000A10FA72": "A+",
-     "RU000A10FAM2": "AAA",
      "RU000A10FAP5": "AAA",
      "RU000A10FCV9": "AAA",
      "RU000A10FDV7": "AA-",
@@ -15168,13 +15224,16 @@
      "RU000A10GJA6": "AAA",
      "RU000A10GL86": "AA",
      "RU000A10GLD6": "AA",
+     "RU000A10GLM7": "AA+",
+     "RU000A10GLN5": "AA+",
+     "RU000A10GLP0": "AA+",
      "RU000A10GMP8": "AA-",
      "RU000A10GN92": "AA",
      "RU000A10GNQ4": "AAA",
      "RU000A10GNR2": "AAA"
     }
    },
-   "updated_at": 1796292618
+   "updated_at": 1796685958
   }
  },
  "meta": {
@@ -18515,6 +18574,15 @@
   "01a24174-3777-7f38-92f0-d20f8ae8c989": 1796399817,
   "01a241bf-1424-7030-818e-f4b70e6ba5d3": 1796399817,
   "01a242b7-67ba-7446-91c0-d8573787d667": 1796425427,
-  "01a242b7-99c2-7ff1-afa8-d0a5598900a9": 1796425427
+  "01a242b7-99c2-7ff1-afa8-d0a5598900a9": 1796425427,
+  "01a2517f-ce30-70fb-9c4e-2e9feb7ab28c": 1796685855,
+  "01a25180-109b-74f1-b757-3deadbcb8b8a": 1796685855,
+  "01a25180-4c7d-7d33-8fdd-699ab0521eea": 1796685855,
+  "01a25180-b937-7ae8-8fae-bc713d0cdeaf": 1796685855,
+  "01a25180-ed23-7adf-a912-9084012f7a1e": 1796685855,
+  "01a25181-1e50-7889-8bce-1e385d4e4cfe": 1796685855,
+  "01a25181-63f8-7001-b37e-44dcc5a26ab2": 1796685855,
+  "01a25182-47c2-7886-944a-9c8735148901": 1796685855,
+  "01a25182-ac1f-758b-9082-ff03d5ab886c": 1796685855
  }
 }
