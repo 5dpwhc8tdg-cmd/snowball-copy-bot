@@ -156,6 +156,19 @@
    },
    "updated_at": 1795047597
   },
+  "RU000A1097X8": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2027-07-29",
+    "name": "БИАНКА ПРЕМИУМ БО-01",
+    "nominal": 1000,
+    "price": 390.4,
+    "price_pct_of_nominal": 39.0,
+    "rating": null,
+    "ytm": 300.5231471326757
+   },
+   "updated_at": 1796890041
+  },
   "RU000A109KV0": {
    "payload": {
     "is_qualified_only": null,
@@ -715,6 +728,19 @@
    },
    "updated_at": 1795639349
   },
+  "RU000A10DPT0": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2030-11-28",
+    "name": "Реиннольц 001Р-04",
+    "nominal": 1000,
+    "price": 377,
+    "price_pct_of_nominal": 37.7,
+    "rating": null,
+    "ytm": 80.13997388745739
+   },
+   "updated_at": 1796890038
+  },
   "RU000A10DRV2": {
    "payload": {
     "is_qualified_only": null,
@@ -779,6 +805,19 @@
     "ytm": 104.60700786671052
    },
    "updated_at": 1796074936
+  },
+  "RU000A10E4Y1": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2028-07-21",
+    "name": "Аэрофьюэлз003Р-01",
+    "nominal": 1000,
+    "price": 946,
+    "price_pct_of_nominal": 94.6,
+    "rating": null,
+    "ytm": 23.961601626781725
+   },
+   "updated_at": 1796890035
   },
   "RU000A10E5Y8": {
    "payload": {
@@ -12626,6 +12665,23 @@
    },
    "updated_at": 1795082290
   },
+  "profile:RU000A1097X8": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796890295
+  },
   "profile:RU000A109B82": {
    "payload": {
     "amort_count": 1,
@@ -13807,6 +13863,23 @@
    },
    "updated_at": 1795639555
   },
+  "profile:RU000A10DPT0": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796890174
+  },
   "profile:RU000A10DRV2": {
    "payload": {
     "amort_count": 0,
@@ -13933,6 +14006,23 @@
    },
    "updated_at": 1795187472
   },
+  "profile:RU000A10E4Y1": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796890163
+  },
   "profile:RU000A10E5Y8": {
    "payload": {
     "amort_count": 0,
@@ -14057,7 +14147,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796762822
+   "updated_at": 1796890151
   },
   "profile:RU000A10E9Z7": {
    "payload": {
@@ -19204,6 +19294,16 @@
   "01a25a41-94f1-7097-9d25-57effd2f90a8": 1796842574,
   "01a25a41-c31d-7548-8da9-71697447b4f3": 1796842574,
   "01a25a53-1feb-7917-8c4e-6b7feecfde9f": 1796842574,
-  "01a25a5a-e098-78e2-a69b-390a56f88e77": 1796842574
+  "01a25a5a-e098-78e2-a69b-390a56f88e77": 1796842574,
+  "01a25c8c-ec23-72c5-bd7e-eafe8ab08c6d": 1796890032,
+  "01a25ebd-a357-7ec2-bf83-9edd94316042": 1796890032,
+  "01a25ebd-d721-71b2-ba3a-87f664460b9f": 1796890032,
+  "01a25ebe-0453-725f-86ba-ad7946ff85ac": 1796890032,
+  "01a25ebe-859c-7ad1-97a6-3cdeb0ff4724": 1796890032,
+  "01a25ebe-b0df-7921-9a95-abd2b86d498b": 1796890032,
+  "01a25ebe-d55f-7969-a3d0-954ca3268502": 1796890032,
+  "01a25ebe-fa11-724f-abec-72496cd52e71": 1796890032,
+  "01a25ef4-1262-7e73-a18c-702ad14d531d": 1796890032,
+  "01a25ef4-4faa-754b-92ef-f7cd3972bb8c": 1796890032
  }
 }
