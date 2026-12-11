@@ -1144,6 +1144,19 @@
    },
    "updated_at": 1796762667
   },
+  "RU000A10G6S6": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2029-09-09",
+    "name": "ПКО ЮСВ 1Р2",
+    "nominal": 1000,
+    "price": 921.3,
+    "price_pct_of_nominal": 92.1,
+    "rating": null,
+    "ytm": 28.933819074225347
+   },
+   "updated_at": 1796952628
+  },
   "RU000A10G7Z9": {
    "payload": {
     "is_qualified_only": null,
@@ -13515,7 +13528,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796686013
+   "updated_at": 1796952684
   },
   "profile:RU000A10CSA6": {
    "payload": {
@@ -13704,7 +13717,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796842910
+   "updated_at": 1796952697
   },
   "profile:RU000A10DD97": {
    "payload": {
@@ -14164,7 +14177,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796842976
+   "updated_at": 1796952674
   },
   "profile:RU000A10EA16": {
    "payload": {
@@ -14902,6 +14915,23 @@
     "putoption": null
    },
    "updated_at": 1796762850
+  },
+  "profile:RU000A10G6S6": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1796952706
   },
   "profile:RU000A10G7Z9": {
    "payload": {
@@ -19304,6 +19334,10 @@
   "01a25ebe-d55f-7969-a3d0-954ca3268502": 1796890032,
   "01a25ebe-fa11-724f-abec-72496cd52e71": 1796890032,
   "01a25ef4-1262-7e73-a18c-702ad14d531d": 1796890032,
-  "01a25ef4-4faa-754b-92ef-f7cd3972bb8c": 1796890032
+  "01a25ef4-4faa-754b-92ef-f7cd3972bb8c": 1796890032,
+  "01a25f4b-b8d0-75e5-b3d5-9e7135e515d6": 1796952626,
+  "01a25f4c-7a10-7b90-9124-f8cdc22b446a": 1796952626,
+  "01a2604e-7425-7b48-b1ff-6bfe41ca9c1c": 1796952626,
+  "01a2604e-dba0-71d4-b1a4-94a502b1bad5": 1796952626
  }
 }
