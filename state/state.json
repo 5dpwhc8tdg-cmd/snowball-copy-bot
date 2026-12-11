@@ -1072,12 +1072,12 @@
     "maturity": "2029-06-14",
     "name": "АСВ БО-05-001P",
     "nominal": 1000,
-    "price": 913.2,
-    "price_pct_of_nominal": 91.3,
+    "price": 855.9,
+    "price_pct_of_nominal": 85.6,
     "rating": null,
-    "ytm": 30.016973280770916
+    "ytm": 34.21622474105229
    },
-   "updated_at": 1795730072
+   "updated_at": 1797008674
   },
   "RU000A10FSG6": {
    "payload": {
@@ -12693,7 +12693,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796890295
+   "updated_at": 1797008736
   },
   "profile:RU000A109B82": {
    "payload": {
@@ -13215,7 +13215,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796842899
+   "updated_at": 1797008789
   },
   "profile:RU000A10BUN7": {
    "payload": {
@@ -13574,7 +13574,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796842920
+   "updated_at": 1797008779
   },
   "profile:RU000A10CU30": {
    "payload": {
@@ -13751,7 +13751,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796842865
+   "updated_at": 1797008725
   },
   "profile:RU000A10DDT6": {
    "payload": {
@@ -14695,7 +14695,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796198769
+   "updated_at": 1797008798
   },
   "profile:RU000A10FKU4": {
    "payload": {
@@ -19338,6 +19338,11 @@
   "01a25f4b-b8d0-75e5-b3d5-9e7135e515d6": 1796952626,
   "01a25f4c-7a10-7b90-9124-f8cdc22b446a": 1796952626,
   "01a2604e-7425-7b48-b1ff-6bfe41ca9c1c": 1796952626,
-  "01a2604e-dba0-71d4-b1a4-94a502b1bad5": 1796952626
+  "01a2604e-dba0-71d4-b1a4-94a502b1bad5": 1796952626,
+  "01a26430-f35a-75db-808c-a994a86b0a90": 1797008671,
+  "01a26431-3c35-7aa8-be91-42059e161417": 1797008671,
+  "01a2657c-4452-7e30-8919-797fb039c070": 1797008671,
+  "01a26582-5056-77df-b1f1-733373c91bbc": 1797008671,
+  "01a265f1-f176-7663-b241-13df15acc628": 1797008671
  }
 }
