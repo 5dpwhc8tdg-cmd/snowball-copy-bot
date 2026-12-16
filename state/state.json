@@ -331,12 +331,12 @@
     "maturity": "2027-05-20",
     "name": "Спектр БО-02",
     "nominal": 1000,
-    "price": 972.8,
-    "price_pct_of_nominal": 97.3,
+    "price": 986.7,
+    "price_pct_of_nominal": 98.7,
     "rating": null,
-    "ytm": 34.006285998532306
+    "ytm": 20.399788776869354
    },
-   "updated_at": 1796074926
+   "updated_at": 1797445138
   },
   "RU000A10BQH7": {
    "payload": {
@@ -370,12 +370,12 @@
     "maturity": "2030-05-29",
     "name": "ДиректЛизинг БО 002Р-05",
     "nominal": 1000,
-    "price": 515.80683,
-    "price_pct_of_nominal": 51.6,
+    "price": 584.90822,
+    "price_pct_of_nominal": 58.5,
     "rating": null,
-    "ytm": 238.5746536017374
+    "ytm": 150.3009475126885
    },
-   "updated_at": 1796762665
+   "updated_at": 1797445135
   },
   "RU000A10BW39": {
    "payload": {
@@ -396,12 +396,12 @@
     "maturity": "2028-06-15",
     "name": "iКаршеринг Руссия 001P-06",
     "nominal": 1000,
-    "price": 415,
-    "price_pct_of_nominal": 41.5,
+    "price": 328.1,
+    "price_pct_of_nominal": 32.8,
     "rating": null,
-    "ytm": 137.98450483677783
+    "ytm": 189.88965452585197
    },
-   "updated_at": 1796292536
+   "updated_at": 1797445141
   },
   "RU000A10BYR0": {
    "payload": {
@@ -448,12 +448,12 @@
     "maturity": "2028-07-02",
     "name": "МИРРИКО БО-П03",
     "nominal": 1000,
-    "price": 481.3,
-    "price_pct_of_nominal": 48.1,
+    "price": 562.6,
+    "price_pct_of_nominal": 56.3,
     "rating": null,
-    "ytm": 223.75384309512884
+    "ytm": 177.5297600519076
    },
-   "updated_at": 1796762669
+   "updated_at": 1797445127
   },
   "RU000A10C5B8": {
    "payload": {
@@ -500,12 +500,12 @@
     "maturity": "2028-07-14",
     "name": "Алтимейт Эдьюкейшн БО-П01",
     "nominal": 1000,
-    "price": 441.7,
-    "price_pct_of_nominal": 44.2,
+    "price": 559.8,
+    "price_pct_of_nominal": 56.0,
     "rating": null,
-    "ytm": 121.32516209254818
+    "ytm": 83.03510909462652
    },
-   "updated_at": 1796685859
+   "updated_at": 1797445129
   },
   "RU000A10C873": {
    "payload": {
@@ -825,12 +825,12 @@
     "maturity": "2030-11-29",
     "name": "АСГ ТРАНСФОРМАТОРЕН БО-01",
     "nominal": 1000,
-    "price": 542.9,
-    "price_pct_of_nominal": 54.3,
+    "price": 512.3,
+    "price_pct_of_nominal": 51.2,
     "rating": null,
-    "ytm": 1917.167308872365
+    "ytm": 8430.016036222998
    },
-   "updated_at": 1796399832
+   "updated_at": 1797445144
   },
   "RU000A10E4F0": {
    "payload": {
@@ -1176,12 +1176,12 @@
     "maturity": "2029-03-06",
     "name": "НПС Капитал 001Р-02",
     "nominal": 1000,
-    "price": 867.1,
-    "price_pct_of_nominal": 86.7,
+    "price": 973.5,
+    "price_pct_of_nominal": 97.4,
     "rating": null,
-    "ytm": 27.217090039574234
+    "ytm": 19.68667215109147
    },
-   "updated_at": 1796762667
+   "updated_at": 1797445133
   },
   "RU000A10G6S6": {
    "payload": {
@@ -12732,7 +12732,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797349640
+   "updated_at": 1797445507
   },
   "profile:RU000A109B82": {
    "payload": {
@@ -13225,7 +13225,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796292710
+   "updated_at": 1797445466
   },
   "profile:RU000A10BQH7": {
    "payload": {
@@ -13305,7 +13305,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796762839
+   "updated_at": 1797445426
   },
   "profile:RU000A10BW39": {
    "payload": {
@@ -13339,7 +13339,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796762786
+   "updated_at": 1797445546
   },
   "profile:RU000A10BYR0": {
    "payload": {
@@ -13407,7 +13407,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797349675
+   "updated_at": 1797445299
   },
   "profile:RU000A10C634": {
    "payload": {
@@ -13424,7 +13424,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796842931
+   "updated_at": 1797445290
   },
   "profile:RU000A10C741": {
    "payload": {
@@ -13487,7 +13487,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796685981
+   "updated_at": 1797445348
   },
   "profile:RU000A10C873": {
    "payload": {
@@ -14061,7 +14061,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796842964
+   "updated_at": 1797445556
   },
   "profile:RU000A10E4F0": {
    "payload": {
@@ -14785,7 +14785,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797008798
+   "updated_at": 1797445309
   },
   "profile:RU000A10FKU4": {
    "payload": {
@@ -15004,7 +15004,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797349618
+   "updated_at": 1797445387
   },
   "profile:RU000A10G6S6": {
    "payload": {
@@ -19444,6 +19444,18 @@
   "01a279b2-c35a-721d-a58d-c7e5ead886de": 1797349531,
   "01a279b2-f49d-7d68-8b62-da756a62ff74": 1797349531,
   "01a279b3-1612-7f84-a517-5d6be2faae6a": 1797349531,
-  "01a27a59-3995-7dfa-81a6-41cd410e420a": 1797349531
+  "01a27a59-3995-7dfa-81a6-41cd410e420a": 1797349531,
+  "01a27e42-aec6-7d9b-b8b2-d6fcbd0f3a12": 1797445124,
+  "01a27e42-d94a-75fb-9c03-346c6fc3a1ac": 1797445124,
+  "01a27e43-329d-717e-92d1-370be1c075cb": 1797445124,
+  "01a27e43-6d2c-7608-b1d3-592f20731165": 1797445124,
+  "01a27e43-a49a-7a89-9a31-0cae1689aa90": 1797445124,
+  "01a27e49-3445-7e25-9676-576c4d6d5a75": 1797445124,
+  "01a27e9b-20bc-751d-9d5e-7d68b0f81950": 1797445124,
+  "01a27ec4-1b83-7df1-b47a-6df1ae6e9dff": 1797445124,
+  "01a27f1e-35fe-7de9-8bbf-3907ea6c310c": 1797445124,
+  "01a27f1e-6cbc-7806-822b-456a324d9d8a": 1797445124,
+  "01a27f45-d8e5-7206-9f13-36299b2733ef": 1797445124,
+  "01a27f65-d3fe-7f3b-bdd3-843e44dedee0": 1797445124
  }
 }
