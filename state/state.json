@@ -487,12 +487,12 @@
     "maturity": "2028-07-13",
     "name": "Кокс 001P-04",
     "nominal": 1000,
-    "price": 927.1,
-    "price_pct_of_nominal": 92.7,
+    "price": 938.9,
+    "price_pct_of_nominal": 93.9,
     "rating": null,
-    "ytm": 69.12086801226539
+    "ytm": 78.534859173565
    },
-   "updated_at": 1795730053
+   "updated_at": 1797532619
   },
   "RU000A10C7C2": {
    "payload": {
@@ -539,12 +539,12 @@
     "maturity": "2028-08-13",
     "name": "АПРИ БО-002Р-11",
     "nominal": 1000,
-    "price": 564.6,
-    "price_pct_of_nominal": 56.5,
+    "price": 533.5,
+    "price_pct_of_nominal": 53.3,
     "rating": null,
-    "ytm": 88.39193228390798
+    "ytm": 96.32582109838759
    },
-   "updated_at": 1795817903
+   "updated_at": 1797532622
   },
   "RU000A10CM14": {
    "payload": {
@@ -552,12 +552,12 @@
     "maturity": "2028-08-25",
     "name": "Росинтер Холдинг БО-01",
     "nominal": 1000,
-    "price": 636.9,
-    "price_pct_of_nominal": 63.7,
+    "price": 461.5,
+    "price_pct_of_nominal": 46.2,
     "rating": null,
-    "ytm": 240.1210121012101
+    "ytm": 549.1086909420031
    },
-   "updated_at": 1795817900
+   "updated_at": 1797532616
   },
   "RU000A10CM71": {
    "payload": {
@@ -13407,7 +13407,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797445299
+   "updated_at": 1797532733
   },
   "profile:RU000A10C634": {
    "payload": {
@@ -13441,7 +13441,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796198686
+   "updated_at": 1797532695
   },
   "profile:RU000A10C758": {
    "payload": {
@@ -13487,7 +13487,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797445348
+   "updated_at": 1797532743
   },
   "profile:RU000A10C873": {
    "payload": {
@@ -13538,7 +13538,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1795817951
+   "updated_at": 1797532723
   },
   "profile:RU000A10CM14": {
    "payload": {
@@ -13555,7 +13555,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796399965
+   "updated_at": 1797532680
   },
   "profile:RU000A10CM71": {
    "payload": {
@@ -15004,7 +15004,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797445387
+   "updated_at": 1797532709
   },
   "profile:RU000A10G6S6": {
    "payload": {
@@ -19456,6 +19456,12 @@
   "01a27f1e-35fe-7de9-8bbf-3907ea6c310c": 1797445124,
   "01a27f1e-6cbc-7806-822b-456a324d9d8a": 1797445124,
   "01a27f45-d8e5-7206-9f13-36299b2733ef": 1797445124,
-  "01a27f65-d3fe-7f3b-bdd3-843e44dedee0": 1797445124
+  "01a27f65-d3fe-7f3b-bdd3-843e44dedee0": 1797445124,
+  "01a28432-d072-7b13-93c2-c0db259d4676": 1797532613,
+  "01a28433-0006-76fb-a940-9b6caca75a3a": 1797532613,
+  "01a28433-2ff5-7ca6-b24a-587abce69158": 1797532613,
+  "01a28433-5b55-76f4-be50-10fcac4ee377": 1797532613,
+  "01a28461-8e1a-7644-8443-55a08a96e4e2": 1797532613,
+  "01a28483-5ef8-757c-a28c-745881e36c25": 1797532613
  }
 }
