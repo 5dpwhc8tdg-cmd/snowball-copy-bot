@@ -1287,6 +1287,19 @@
    },
    "updated_at": 1797602410
   },
+  "RU000A10GE69": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2030-10-15",
+    "name": "ЭкономЛизинг 002Р-04",
+    "nominal": 1000,
+    "price": 987.9,
+    "price_pct_of_nominal": 98.8,
+    "rating": null,
+    "ytm": 22.54932129373615
+   },
+   "updated_at": 1797619513
+  },
   "RU000A10GLD6": {
    "payload": {
     "is_qualified_only": null,
@@ -15220,6 +15233,23 @@
    },
    "updated_at": 1797602582
   },
+  "profile:RU000A10GE69": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1797619538
+  },
   "profile:RU000A10GG75": {
    "payload": {
     "amort_count": 20,
@@ -19656,6 +19686,8 @@
   "01a28916-8611-768b-982d-4ee8514dfd68": 1797602384,
   "01a28919-aa04-759e-bd3e-43829628ae86": 1797602384,
   "01a2891a-0ed2-75de-a3c9-1236c9f9ab87": 1797602384,
-  "01a2891b-2086-7f9d-90c5-46b615314046": 1797602384
+  "01a2891b-2086-7f9d-90c5-46b615314046": 1797602384,
+  "01a289bd-3ef6-79f1-8548-17638fcd8a77": 1797619511,
+  "01a28a07-cb17-72c4-9b43-f549e9a33849": 1797619511
  }
 }
