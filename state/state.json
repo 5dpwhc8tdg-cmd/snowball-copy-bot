@@ -312,6 +312,19 @@
    },
    "updated_at": 1796685878
   },
+  "RU000A10BAP4": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2027-04-01",
+    "name": "Эталон-Финанс 002Р-03",
+    "nominal": 1000,
+    "price": 971,
+    "price_pct_of_nominal": 97.1,
+    "rating": null,
+    "ytm": 36.35298832266377
+   },
+   "updated_at": 1797938322
+  },
   "RU000A10BHX3": {
    "payload": {
     "is_qualified_only": null,
@@ -13284,6 +13297,23 @@
    },
    "updated_at": 1796686065
   },
+  "profile:RU000A10BAP4": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1797938343
+  },
   "profile:RU000A10BHX3": {
    "payload": {
     "amort_count": 0,
@@ -19690,6 +19720,7 @@
   "01a289bd-3ef6-79f1-8548-17638fcd8a77": 1797619511,
   "01a28a07-cb17-72c4-9b43-f549e9a33849": 1797619511,
   "01a2995a-977e-7b04-80f1-9b6b77b32b7b": 1797871246,
-  "01a29a13-8271-7e2f-97ca-8b27e652b532": 1797894968
+  "01a29a13-8271-7e2f-97ca-8b27e652b532": 1797894968,
+  "01a29d38-0fc5-705b-8368-970fc6963df9": 1797938318
  }
 }
