@@ -227,12 +227,12 @@
     "maturity": "2027-12-21",
     "name": "МИРРИКО БО-П02",
     "nominal": 1000,
-    "price": 631.9,
-    "price_pct_of_nominal": 63.2,
+    "price": 665,
+    "price_pct_of_nominal": 66.5,
     "rating": null,
-    "ytm": 70.5595670050653
+    "ytm": 67.49481015811088
    },
-   "updated_at": 1797349540
+   "updated_at": 1797995554
   },
   "RU000A10AS28": {
    "payload": {
@@ -877,12 +877,12 @@
     "maturity": "2028-09-12",
     "name": "Балтийский лизинг ООО БО-П22",
     "nominal": 1000,
-    "price": 626.5,
-    "price_pct_of_nominal": 62.6,
+    "price": 406.6,
+    "price_pct_of_nominal": 40.7,
     "rating": null,
-    "ytm": 55.569588983856
+    "ytm": 120.9415286804022
    },
-   "updated_at": 1795047595
+   "updated_at": 1797995560
   },
   "RU000A10DYZ9": {
    "payload": {
@@ -923,6 +923,19 @@
    },
    "updated_at": 1796890035
   },
+  "RU000A10E5C4": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2029-07-06",
+    "name": "АПРИ БО-002Р-13",
+    "nominal": 1000,
+    "price": 413.9,
+    "price_pct_of_nominal": 41.4,
+    "rating": null,
+    "ytm": 105.70012817525657
+   },
+   "updated_at": 1797995557
+  },
   "RU000A10E5Y8": {
    "payload": {
     "is_qualified_only": null,
@@ -948,6 +961,19 @@
     "ytm": 36.40479525360956
    },
    "updated_at": 1796685863
+  },
+  "RU000A10E6D0": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2028-01-19",
+    "name": "ВУШ БО 001P-05",
+    "nominal": 1000,
+    "price": 636.8,
+    "price_pct_of_nominal": 63.7,
+    "rating": null,
+    "ytm": 85.3861278938206
+   },
+   "updated_at": 1797995551
   },
   "RU000A10E6J7": {
    "payload": {
@@ -12853,7 +12879,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797602534
+   "updated_at": 1797995772
   },
   "profile:RU000A1097X8": {
    "payload": {
@@ -13014,7 +13040,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797349685
+   "updated_at": 1797995699
   },
   "profile:RU000A10ARZ9": {
    "payload": {
@@ -14208,32 +14234,20 @@
   },
   "profile:RU000A10DUQ6": {
    "payload": {
-    "amort_count": 12,
-    "amort_upcoming": 12,
-    "avg_value_5d": 5425154.760000001,
-    "bond_subtype": "До погашения",
+    "amort_count": 0,
+    "bond_subtype": null,
     "calloption": null,
-    "coupon_count": 20,
+    "coupon_count": 0,
     "coupon_details": null,
-    "coupon_period_days": null,
-    "days_history": 171,
-    "days_to_redemption": "663",
-    "drawdown_from_max_pct": -36.50182797767943,
-    "has_prospectus": "1",
-    "max_52w": 103.94,
-    "min_52w": 58.34,
-    "next_amort_date": "2027-10-18",
-    "next_coupon_date": "2026-11-22",
-    "next_coupon_days": 2,
-    "next_coupon_pct": 20.0,
-    "next_coupon_value": 16.44,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
     "offerdate": null,
-    "prev_drops": 32,
-    "prev_drops_rebound_median_pct": 0.28840294723349064,
-    "prev_drops_up_share_pct": 53.125,
     "putoption": null
    },
-   "updated_at": 1795082293
+   "updated_at": 1797995898
   },
   "profile:RU000A10DYZ9": {
    "payload": {
@@ -14315,6 +14329,23 @@
    },
    "updated_at": 1796890163
   },
+  "profile:RU000A10E5C4": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1797995825
+  },
   "profile:RU000A10E5Y8": {
    "payload": {
     "amort_count": 0,
@@ -14351,32 +14382,20 @@
   },
   "profile:RU000A10E6D0": {
    "payload": {
-    "amort_count": 1,
-    "amort_upcoming": 1,
-    "avg_value_5d": 3408961.82,
-    "bond_subtype": "До погашения",
+    "amort_count": 0,
+    "bond_subtype": null,
     "calloption": null,
-    "coupon_count": 20,
-    "coupon_details": "Фиксированный с известными купонами",
-    "coupon_period_days": null,
-    "days_history": 171,
-    "days_to_redemption": "426",
-    "drawdown_from_max_pct": -23.398356272898305,
-    "has_prospectus": "1",
-    "max_52w": 100.99,
-    "min_52w": 77.36,
-    "next_amort_date": "2028-01-19",
-    "next_coupon_date": "2026-11-25",
-    "next_coupon_days": 5,
-    "next_coupon_pct": 22.0,
-    "next_coupon_value": 18.08,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
     "offerdate": null,
-    "prev_drops": 24,
-    "prev_drops_rebound_median_pct": 0.5053657675380554,
-    "prev_drops_up_share_pct": 59.09090909090909,
     "putoption": null
    },
-   "updated_at": 1795107097
+   "updated_at": 1797995646
   },
   "profile:RU000A10E6J7": {
    "payload": {
@@ -19721,6 +19740,11 @@
   "01a28a07-cb17-72c4-9b43-f549e9a33849": 1797619511,
   "01a2995a-977e-7b04-80f1-9b6b77b32b7b": 1797871246,
   "01a29a13-8271-7e2f-97ca-8b27e652b532": 1797894968,
-  "01a29d38-0fc5-705b-8368-970fc6963df9": 1797938318
+  "01a29d38-0fc5-705b-8368-970fc6963df9": 1797938318,
+  "01a29e66-99f1-729f-bd05-474c0a3f92de": 1797995548,
+  "01a29e67-2521-78f1-864b-60d3a40a6630": 1797995548,
+  "01a29e67-cac4-7eb2-bddc-3327d5a91b5d": 1797995548,
+  "01a29e68-0fac-7032-9b83-0899ec531f10": 1797995548,
+  "01a29ea3-090a-728e-996b-8a0c1f98c495": 1797995548
  }
 }
