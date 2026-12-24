@@ -877,12 +877,12 @@
     "maturity": "2028-12-11",
     "name": "ТАЛЬВЕН БО-П01",
     "nominal": 1000,
-    "price": 838.8,
-    "price_pct_of_nominal": 83.9,
+    "price": 752.4,
+    "price_pct_of_nominal": 75.2,
     "rating": null,
-    "ytm": 42.25791482359121
+    "ytm": 62.53709108808291
    },
-   "updated_at": 1795639334
+   "updated_at": 1798103212
   },
   "RU000A10DUQ6": {
    "payload": {
@@ -14260,7 +14260,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1795639491
+   "updated_at": 1798103253
   },
   "profile:RU000A10DUQ6": {
    "payload": {
@@ -14374,7 +14374,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797995825
+   "updated_at": 1798103241
   },
   "profile:RU000A10E5Y8": {
    "payload": {
@@ -14425,7 +14425,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797995646
+   "updated_at": 1798103264
   },
   "profile:RU000A10E6J7": {
    "payload": {
@@ -19786,6 +19786,9 @@
   "01a2a347-7ff8-7417-92d8-93337d68d6dd": 1798046226,
   "01a2a347-c1e8-7b3b-99b9-dcfd2b6ea432": 1798046226,
   "01a2a348-1e71-70e8-90f3-f5a475842d75": 1798046226,
-  "01a2a348-670c-79c9-92f5-bc85f41c339b": 1798046226
+  "01a2a348-670c-79c9-92f5-bc85f41c339b": 1798046226,
+  "01a2a6eb-0220-73c7-bb6b-ce870a3fb979": 1798103210,
+  "01a2a6fc-8fa1-7051-9b9a-0e72736978f8": 1798103210,
+  "01a2a70c-628c-760b-a411-5a8b3405e6af": 1798103210
  }
 }
