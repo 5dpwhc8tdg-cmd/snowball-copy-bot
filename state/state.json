@@ -474,12 +474,12 @@
     "maturity": "2028-06-15",
     "name": "iКаршеринг Руссия 001P-06",
     "nominal": 1000,
-    "price": 328.1,
-    "price_pct_of_nominal": 32.8,
+    "price": 256.4,
+    "price_pct_of_nominal": 25.6,
     "rating": null,
-    "ytm": 189.88965452585197
+    "ytm": 273.08629789073615
    },
-   "updated_at": 1797445141
+   "updated_at": 1798129568
   },
   "RU000A10BYR0": {
    "payload": {
@@ -1364,6 +1364,19 @@
     "ytm": 16.748905039349204
    },
    "updated_at": 1797602407
+  },
+  "RU000A10GX09": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2029-12-24",
+    "name": "Минфин Камчатского края 34002",
+    "nominal": 1000,
+    "price": 1004.8,
+    "price_pct_of_nominal": 100.5,
+    "rating": null,
+    "ytm": 19.799873656006696
+   },
+   "updated_at": 1798129570
   },
   "TMON": {
    "payload": {
@@ -14277,7 +14290,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797995898
+   "updated_at": 1798129689
   },
   "profile:RU000A10DYZ9": {
    "payload": {
@@ -15372,6 +15385,23 @@
     "putoption": null
    },
    "updated_at": 1797602572
+  },
+  "profile:RU000A10GX09": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1798129639
   },
   "profile:TMON": {
    "payload": {
@@ -19789,6 +19819,9 @@
   "01a2a348-670c-79c9-92f5-bc85f41c339b": 1798046226,
   "01a2a6eb-0220-73c7-bb6b-ce870a3fb979": 1798103210,
   "01a2a6fc-8fa1-7051-9b9a-0e72736978f8": 1798103210,
-  "01a2a70c-628c-760b-a411-5a8b3405e6af": 1798103210
+  "01a2a70c-628c-760b-a411-5a8b3405e6af": 1798103210,
+  "01a2a832-7fb8-7f29-9f07-a59c12477afa": 1798129566,
+  "01a2a832-b71d-7e06-9829-9a0fef27f6d6": 1798129566,
+  "01a2a881-57fe-7fde-ac35-4582406d3507": 1798129566
  }
 }
