@@ -71,12 +71,12 @@
     "maturity": "2032-11-24",
     "name": "АФК Система БО 001Р-24",
     "nominal": 1000,
-    "price": 999.3,
-    "price_pct_of_nominal": 99.9,
+    "price": 988.7,
+    "price_pct_of_nominal": 98.9,
     "rating": null,
-    "ytm": 10.691784637252454
+    "ytm": 19.709299706740673
    },
-   "updated_at": 1795639352
+   "updated_at": 1798213112
   },
   "RU000A107FG5": {
    "payload": {
@@ -656,12 +656,12 @@
     "maturity": "2028-10-31",
     "name": "Феррум БП2",
     "nominal": 1000,
-    "price": 411.9,
-    "price_pct_of_nominal": 41.2,
+    "price": 371.3,
+    "price_pct_of_nominal": 37.1,
     "rating": null,
-    "ytm": 482.7452248396282
+    "ytm": 664.5852094874183
    },
-   "updated_at": 1796685866
+   "updated_at": 1798213107
   },
   "RU000A10CST6": {
    "payload": {
@@ -929,12 +929,12 @@
     "maturity": "2029-01-04",
     "name": "Ломбард 888 БО-01",
     "nominal": 1000,
-    "price": 911.9,
-    "price_pct_of_nominal": 91.2,
+    "price": 998.4,
+    "price_pct_of_nominal": 99.8,
     "rating": null,
-    "ytm": 104.60700786671052
+    "ytm": 24.052439517063704
    },
-   "updated_at": 1796074936
+   "updated_at": 1798213109
   },
   "RU000A10E4Y1": {
    "payload": {
@@ -12515,7 +12515,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1795639566
+   "updated_at": 1798213185
   },
   "profile:RU000A106UA9": {
    "payload": {
@@ -13889,7 +13889,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796952684
+   "updated_at": 1798213153
   },
   "profile:RU000A10CSA6": {
    "payload": {
@@ -14078,7 +14078,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1798046388
+   "updated_at": 1798213163
   },
   "profile:RU000A10DD97": {
    "payload": {
@@ -14354,7 +14354,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796198731
+   "updated_at": 1798213173
   },
   "profile:RU000A10E4U9": {
    "payload": {
@@ -19854,6 +19854,12 @@
   "01a2a832-b71d-7e06-9829-9a0fef27f6d6": 1798129566,
   "01a2a881-57fe-7fde-ac35-4582406d3507": 1798129566,
   "01a2ac01-fefd-7765-a228-8a5e98309b4b": 1798185725,
-  "01a2ac05-3be3-778d-b31b-d89d2a58ba82": 1798185725
+  "01a2ac05-3be3-778d-b31b-d89d2a58ba82": 1798185725,
+  "01a2ad4e-7443-74c8-bbc1-3881ce4f159c": 1798213105,
+  "01a2ad4e-b392-792c-ac08-76ed19d6d9db": 1798213105,
+  "01a2ad4e-fd50-7923-ad95-17f0c08103e3": 1798213105,
+  "01a2ad5c-a339-7af1-9ac7-50ca3553f720": 1798213105,
+  "01a2ad8f-ab1a-7926-9326-268529ec9136": 1798213105,
+  "01a2adce-23fe-738e-9717-4c505b30d149": 1798213105
  }
 }
