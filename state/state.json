@@ -793,6 +793,19 @@
    },
    "updated_at": 1795025283
   },
+  "RU000A10DG78": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2030-10-23",
+    "name": "ЛК АдвансТрак 001Р-01",
+    "nominal": 1000,
+    "price": 813.9,
+    "price_pct_of_nominal": 81.4,
+    "rating": null,
+    "ytm": 46.70408827515554
+   },
+   "updated_at": 1798185728
+  },
   "RU000A10DJM8": {
    "payload": {
     "is_qualified_only": null,
@@ -13364,7 +13377,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1798046344
+   "updated_at": 1798185872
   },
   "profile:RU000A10BHX3": {
    "payload": {
@@ -14117,6 +14130,23 @@
     "putoption": null
    },
    "updated_at": 1796075174
+  },
+  "profile:RU000A10DG78": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1798185941
   },
   "profile:RU000A10DJM8": {
    "payload": {
@@ -19822,6 +19852,8 @@
   "01a2a70c-628c-760b-a411-5a8b3405e6af": 1798103210,
   "01a2a832-7fb8-7f29-9f07-a59c12477afa": 1798129566,
   "01a2a832-b71d-7e06-9829-9a0fef27f6d6": 1798129566,
-  "01a2a881-57fe-7fde-ac35-4582406d3507": 1798129566
+  "01a2a881-57fe-7fde-ac35-4582406d3507": 1798129566,
+  "01a2ac01-fefd-7765-a228-8a5e98309b4b": 1798185725,
+  "01a2ac05-3be3-778d-b31b-d89d2a58ba82": 1798185725
  }
 }
