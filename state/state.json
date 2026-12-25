@@ -650,6 +650,19 @@
    },
    "updated_at": 1796842584
   },
+  "RU000A10CR92": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2028-08-31",
+    "name": "КВАЗАРЛ-01",
+    "nominal": 1000,
+    "price": 577.467,
+    "price_pct_of_nominal": 57.7,
+    "rating": null,
+    "ytm": 13.242520863215875
+   },
+   "updated_at": 1798231946
+  },
   "RU000A10CRG5": {
    "payload": {
     "is_qualified_only": null,
@@ -13874,6 +13887,23 @@
    },
    "updated_at": 1795107076
   },
+  "profile:RU000A10CR92": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1798231965
+  },
   "profile:RU000A10CRG5": {
    "payload": {
     "amort_count": 0,
@@ -19860,6 +19890,7 @@
   "01a2ad4e-fd50-7923-ad95-17f0c08103e3": 1798213105,
   "01a2ad5c-a339-7af1-9ac7-50ca3553f720": 1798213105,
   "01a2ad8f-ab1a-7926-9326-268529ec9136": 1798213105,
-  "01a2adce-23fe-738e-9717-4c505b30d149": 1798213105
+  "01a2adce-23fe-738e-9717-4c505b30d149": 1798213105,
+  "01a2ade8-b752-7635-9c99-c6cabed8f2d7": 1798231944
  }
 }
