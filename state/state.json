@@ -643,12 +643,12 @@
     "maturity": "2028-08-29",
     "name": "Айдеко БО-01",
     "nominal": 1000,
-    "price": 864.675,
-    "price_pct_of_nominal": 86.5,
+    "price": 878.85,
+    "price_pct_of_nominal": 87.9,
     "rating": null,
-    "ytm": 28.582068263058034
+    "ytm": 19.773368586521993
    },
-   "updated_at": 1796842584
+   "updated_at": 1798292940
   },
   "RU000A10CR92": {
    "payload": {
@@ -13856,7 +13856,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796842809
+   "updated_at": 1798292999
   },
   "profile:RU000A10CM89": {
    "payload": {
@@ -19891,6 +19891,7 @@
   "01a2ad5c-a339-7af1-9ac7-50ca3553f720": 1798213105,
   "01a2ad8f-ab1a-7926-9326-268529ec9136": 1798213105,
   "01a2adce-23fe-738e-9717-4c505b30d149": 1798213105,
-  "01a2ade8-b752-7635-9c99-c6cabed8f2d7": 1798231944
+  "01a2ade8-b752-7635-9c99-c6cabed8f2d7": 1798231944,
+  "01a2b1bc-110a-7ad5-b911-f357ace5fd2e": 1798292938
  }
 }
