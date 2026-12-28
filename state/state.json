@@ -188,12 +188,12 @@
     "maturity": "2027-07-29",
     "name": "БИАНКА ПРЕМИУМ БО-01",
     "nominal": 1000,
-    "price": 390.4,
-    "price_pct_of_nominal": 39.0,
+    "price": 531.8,
+    "price_pct_of_nominal": 53.2,
     "rating": null,
-    "ytm": 300.5231471326757
+    "ytm": 188.56454874122264
    },
-   "updated_at": 1796890041
+   "updated_at": 1798491801
   },
   "RU000A109KV0": {
    "payload": {
@@ -435,12 +435,12 @@
     "maturity": "2028-05-26",
     "name": "ВУШ БО 001P-04",
     "nominal": 1000,
-    "price": 492,
-    "price_pct_of_nominal": 49.2,
+    "price": 510.8,
+    "price_pct_of_nominal": 51.1,
     "rating": null,
-    "ytm": 110.77367394975043
+    "ytm": 104.68820403145497
    },
-   "updated_at": 1796842603
+   "updated_at": 1798491804
   },
   "RU000A10BUN7": {
    "payload": {
@@ -617,12 +617,12 @@
     "maturity": "2028-08-13",
     "name": "АПРИ БО-002Р-11",
     "nominal": 1000,
-    "price": 533.5,
-    "price_pct_of_nominal": 53.3,
+    "price": 449.7,
+    "price_pct_of_nominal": 45.0,
     "rating": null,
-    "ytm": 96.32582109838759
+    "ytm": 129.53983927354483
    },
-   "updated_at": 1797532622
+   "updated_at": 1798491799
   },
   "RU000A10CM14": {
    "payload": {
@@ -994,12 +994,12 @@
     "maturity": "2029-07-11",
     "name": "ГЛОРАКС 001Р-05",
     "nominal": 1000,
-    "price": 784.1,
-    "price_pct_of_nominal": 78.4,
+    "price": 632.5,
+    "price_pct_of_nominal": 63.2,
     "rating": null,
-    "ytm": 36.40479525360956
+    "ytm": 55.094550564163825
    },
-   "updated_at": 1796685863
+   "updated_at": 1798491797
   },
   "RU000A10E6D0": {
    "payload": {
@@ -1078,6 +1078,19 @@
     "ytm": 27.419927422490993
    },
    "updated_at": 1795639343
+  },
+  "RU000A10EES4": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2029-02-15",
+    "name": "ВИС ФИНАНС БО-П11",
+    "nominal": 1000,
+    "price": 719.4,
+    "price_pct_of_nominal": 71.9,
+    "rating": null,
+    "ytm": 41.87440383125801
+   },
+   "updated_at": 1798491807
   },
   "RU000A10EHB3": {
    "payload": {
@@ -12948,7 +12961,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797445507
+   "updated_at": 1798491893
   },
   "profile:RU000A109B82": {
    "payload": {
@@ -13390,7 +13403,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1798185872
+   "updated_at": 1798491942
   },
   "profile:RU000A10BHX3": {
    "payload": {
@@ -13572,7 +13585,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797349608
+   "updated_at": 1798491918
   },
   "profile:RU000A10BUN7": {
    "payload": {
@@ -13822,7 +13835,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797532723
+   "updated_at": 1798491881
   },
   "profile:RU000A10CM14": {
    "payload": {
@@ -14333,7 +14346,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1798103253
+   "updated_at": 1798491906
   },
   "profile:RU000A10DUQ6": {
    "payload": {
@@ -14481,7 +14494,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1796686003
+   "updated_at": 1798491866
   },
   "profile:RU000A10E6D0": {
    "payload": {
@@ -14613,6 +14626,23 @@
     "putoption": null
    },
    "updated_at": 1795639532
+  },
+  "profile:RU000A10EES4": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1798491930
   },
   "profile:RU000A10EHB3": {
    "payload": {
@@ -19892,6 +19922,13 @@
   "01a2ad8f-ab1a-7926-9326-268529ec9136": 1798213105,
   "01a2adce-23fe-738e-9717-4c505b30d149": 1798213105,
   "01a2ade8-b752-7635-9c99-c6cabed8f2d7": 1798231944,
-  "01a2b1bc-110a-7ad5-b911-f357ace5fd2e": 1798292938
+  "01a2b1bc-110a-7ad5-b911-f357ace5fd2e": 1798292938,
+  "01a2bd51-e720-7c01-84d8-433e63af61c3": 1798491794,
+  "01a2bd52-7650-7215-8ad5-695e514c491d": 1798491794,
+  "01a2bd52-b1cc-7490-ac50-5a1ddfe5a07d": 1798491794,
+  "01a2bd52-e2fb-7da8-9a38-021454d8341c": 1798491794,
+  "01a2bd53-0bb9-754d-85fb-f132f8ba64ce": 1798491794,
+  "01a2bd53-38b3-7c23-87b3-c9f5d17b87b0": 1798491794,
+  "01a2be0d-d041-735c-9a8d-6b0f052f7a3d": 1798491794
  }
 }
