@@ -175,12 +175,12 @@
     "maturity": "2027-07-22",
     "name": "ГК Самолет БО-П14",
     "nominal": 1000,
-    "price": 309.9,
-    "price_pct_of_nominal": 31.0,
+    "price": 269.9,
+    "price_pct_of_nominal": 27.0,
     "rating": null,
-    "ytm": 413.09205937141957
+    "ytm": 499.2884624298892
    },
-   "updated_at": 1797602397
+   "updated_at": 1798643956
   },
   "RU000A1097X8": {
    "payload": {
@@ -214,12 +214,12 @@
     "maturity": "2027-09-22",
     "name": "ВИС ФИНАНС БО-П06",
     "nominal": 1000,
-    "price": 956.9,
-    "price_pct_of_nominal": 95.7,
+    "price": 925.6,
+    "price_pct_of_nominal": 92.6,
     "rating": null,
-    "ytm": 22.883576530683175
+    "ytm": 29.038228759907156
    },
-   "updated_at": 1797602391
+   "updated_at": 1798643951
   },
   "RU000A10AFQ3": {
    "payload": {
@@ -942,12 +942,12 @@
     "maturity": "2028-09-12",
     "name": "Балтийский лизинг ООО БО-П22",
     "nominal": 1000,
-    "price": 406.6,
-    "price_pct_of_nominal": 40.7,
+    "price": 372.4,
+    "price_pct_of_nominal": 37.2,
     "rating": null,
-    "ytm": 120.9415286804022
+    "ytm": 135.47871266056836
    },
-   "updated_at": 1797995560
+   "updated_at": 1798643953
   },
   "RU000A10DYZ9": {
    "payload": {
@@ -12970,7 +12970,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797995772
+   "updated_at": 1798644043
   },
   "profile:RU000A1097X8": {
    "payload": {
@@ -13032,7 +13032,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797602512
+   "updated_at": 1798644016
   },
   "profile:RU000A109UE5": {
    "payload": {
@@ -13679,7 +13679,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1798046334
+   "updated_at": 1798644034
   },
   "profile:RU000A10BYR0": {
    "payload": {
@@ -14423,7 +14423,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1798129689
+   "updated_at": 1798644024
   },
   "profile:RU000A10DYZ9": {
    "payload": {
@@ -14702,7 +14702,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1798491930
+   "updated_at": 1798644007
   },
   "profile:RU000A10EHB3": {
    "payload": {
@@ -19994,6 +19994,14 @@
   "01a2c1b0-ef36-7704-8150-39725edf0ac1": 1798591045,
   "01a2c1b2-2e5e-72a1-8451-bb44b2868e05": 1798591045,
   "01a2c1b7-476c-786f-a969-b67d1fd0817f": 1798591045,
-  "01a2c2b5-8ed5-77d8-82a1-fab4bb1e93ed": 1798591045
+  "01a2c2b5-8ed5-77d8-82a1-fab4bb1e93ed": 1798591045,
+  "01a2c753-9a11-7bb2-bf07-a2b920b92890": 1798643949,
+  "01a2c753-c5f6-7c66-8662-a5e72fbe7e74": 1798643949,
+  "01a2c753-f6e3-7ad0-a5af-9ba259f4cb0e": 1798643949,
+  "01a2c754-4563-72ca-9cf7-f15f74d14653": 1798643949,
+  "01a2c754-bde7-7d68-88e0-c2e9cd653a59": 1798643949,
+  "01a2c755-b675-783b-9367-f887a7534f32": 1798643949,
+  "01a2c757-1055-7469-982a-96a987353a4d": 1798643949,
+  "01a2c780-56fc-7f3c-a60c-9ce2b745bb74": 1798643949
  }
 }
