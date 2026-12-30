@@ -253,12 +253,12 @@
     "maturity": "2028-02-25",
     "name": "АБЗ-1 002P-02",
     "nominal": 1000,
-    "price": 791.413,
-    "price_pct_of_nominal": 79.1,
+    "price": 771.9575,
+    "price_pct_of_nominal": 77.2,
     "rating": null,
-    "ytm": 19.70727623207629
+    "ytm": 18.010937760170943
    },
-   "updated_at": 1797602394
+   "updated_at": 1798591051
   },
   "RU000A10B2F7": {
    "payload": {
@@ -285,6 +285,19 @@
     "ytm": 25.06402129373835
    },
    "updated_at": 1796842589
+  },
+  "RU000A10B4H9": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2030-03-15",
+    "name": "ИПС БО-01",
+    "nominal": 1000,
+    "price": 190.82,
+    "price_pct_of_nominal": 19.1,
+    "rating": null,
+    "ytm": 141.41327964562103
+   },
+   "updated_at": 1798591049
   },
   "RU000A10B735": {
    "payload": {
@@ -740,6 +753,19 @@
     "ytm": 36.95302669326655
    },
    "updated_at": 1796685874
+  },
+  "RU000A10DA41": {
+   "payload": {
+    "is_qualified_only": null,
+    "maturity": "2028-10-12",
+    "name": "ВИС ФИНАНС БО-П10",
+    "nominal": 1000,
+    "price": 777,
+    "price_pct_of_nominal": 77.7,
+    "rating": null,
+    "ytm": 34.765080264323224
+   },
+   "updated_at": 1798591047
   },
   "RU000A10DCK7": {
    "payload": {
@@ -13214,7 +13240,7 @@
     "offerdate": null,
     "putoption": null
    },
-   "updated_at": 1797602523
+   "updated_at": 1798591104
   },
   "profile:RU000A10B2D2": {
    "payload": {
@@ -13324,6 +13350,23 @@
     "putoption": null
    },
    "updated_at": 1795082475
+  },
+  "profile:RU000A10B4H9": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1798591093
   },
   "profile:RU000A10B4M9": {
    "payload": {
@@ -14105,6 +14148,23 @@
     "putoption": null
    },
    "updated_at": 1795187475
+  },
+  "profile:RU000A10DA41": {
+   "payload": {
+    "amort_count": 0,
+    "bond_subtype": null,
+    "calloption": null,
+    "coupon_count": 0,
+    "coupon_details": null,
+    "days_to_redemption": null,
+    "faceunit": null,
+    "facevalue": null,
+    "has_prospectus": null,
+    "lotsize": null,
+    "offerdate": null,
+    "putoption": null
+   },
+   "updated_at": 1798591080
   },
   "profile:RU000A10DCK7": {
    "payload": {
@@ -19930,6 +19990,10 @@
   "01a2bd53-0bb9-754d-85fb-f132f8ba64ce": 1798491794,
   "01a2bd53-38b3-7c23-87b3-c9f5d17b87b0": 1798491794,
   "01a2be0d-d041-735c-9a8d-6b0f052f7a3d": 1798491794,
-  "01a2c192-1cff-7461-bb05-3fb605867f7d": 1798544371
+  "01a2c192-1cff-7461-bb05-3fb605867f7d": 1798544371,
+  "01a2c1b0-ef36-7704-8150-39725edf0ac1": 1798591045,
+  "01a2c1b2-2e5e-72a1-8451-bb44b2868e05": 1798591045,
+  "01a2c1b7-476c-786f-a969-b67d1fd0817f": 1798591045,
+  "01a2c2b5-8ed5-77d8-82a1-fab4bb1e93ed": 1798591045
  }
 }
